@@ -1,0 +1,90 @@
+{
+  "source_mph": "D:\\Tmp\\AI\\re15\\Heroes_Lore_Wind_Of_Soltia_decompile\\npc\\04.mph",
+  "flags": "0x0C000000",
+  "has_palette_complex_mode": true,
+  "has_flip": true,
+  "frame_count": 8,
+  "frames": [
+    {
+      "frame": 0,
+      "mpd_index": 0,
+      "offset": 0,
+      "frame_flags": "0x9800",
+      "png_size": 505,
+      "width": 12,
+      "height": 25,
+      "crc_ok": true
+    },
+    {
+      "frame": 1,
+      "mpd_index": 0,
+      "offset": 373,
+      "frame_flags": "0x9800",
+      "png_size": 505,
+      "width": 12,
+      "height": 25,
+      "crc_ok": true
+    },
+    {
+      "frame": 2,
+      "mpd_index": 0,
+      "offset": 746,
+      "frame_flags": "0x9800",
+      "png_size": 505,
+      "width": 12,
+      "height": 25,
+      "crc_ok": true
+    },
+    {
+      "frame": 3,
+      "mpd_index": 0,
+      "offset": 1119,
+      "frame_flags": "0x9800",
+      "png_size": 505,
+      "width": 12,
+      "height": 25,
+      "crc_ok": true
+    },
+    {
+      "frame": 4,
+      "mpd_index": 0,
+      "offset": 1492,
+      "frame_flags": "0x9800",
+      "png_size": 505,
+      "width": 12,
+      "height": 25,
+      "crc_ok": true
+    },
+    {
+      "frame": 5,
+      "mpd_index": 0,
+      "offset": 1865,
+      "frame_flags": "0x9800",
+      "png_size": 505,
+      "width": 12,
+      "height": 25,
+      "crc_ok": true
+    },
+    {
+      "frame": 6,
+      "mpd_index": 0,
+      "offset": 2238,
+      "frame_flags": "0x9800",
+      "png_size": 518,
+      "width": 12,
+      "height": 26,
+      "crc_ok": true
+    },
+    {
+      "frame": 7,
+      "mpd_index": 0,
+      "offset": 2624,
+      "frame_flags": "0x9800",
+      "png_size": 505,
+      "width": 12,
+      "height": 25,
+      "crc_ok": true
+    }
+  ],
+  "errors": []
+}

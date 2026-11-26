@@ -1,0 +1,320 @@
+{
+  "source_mph": "D:\\Tmp\\AI\\re15\\Heroes_Lore_Wind_Of_Soltia_decompile\\m\\t\\t08.mph",
+  "flags": "0x04000000",
+  "has_palette_complex_mode": false,
+  "has_flip": true,
+  "frame_count": 31,
+  "frames": [
+    {
+      "frame": 0,
+      "mpd_index": 0,
+      "offset": 0,
+      "frame_flags": "0x8800",
+      "png_size": 172,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 1,
+      "mpd_index": 0,
+      "offset": 152,
+      "frame_flags": "0x8800",
+      "png_size": 242,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 2,
+      "mpd_index": 0,
+      "offset": 374,
+      "frame_flags": "0x8800",
+      "png_size": 172,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 3,
+      "mpd_index": 0,
+      "offset": 526,
+      "frame_flags": "0x8800",
+      "png_size": 239,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 4,
+      "mpd_index": 0,
+      "offset": 745,
+      "frame_flags": "0x8800",
+      "png_size": 239,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 5,
+      "mpd_index": 0,
+      "offset": 964,
+      "frame_flags": "0x8800",
+      "png_size": 260,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 6,
+      "mpd_index": 0,
+      "offset": 1204,
+      "frame_flags": "0x8800",
+      "png_size": 257,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 7,
+      "mpd_index": 0,
+      "offset": 1441,
+      "frame_flags": "0x8800",
+      "png_size": 257,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 8,
+      "mpd_index": 0,
+      "offset": 1678,
+      "frame_flags": "0x8800",
+      "png_size": 263,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 9,
+      "mpd_index": 0,
+      "offset": 1921,
+      "frame_flags": "0x8800",
+      "png_size": 257,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 10,
+      "mpd_index": 0,
+      "offset": 2158,
+      "frame_flags": "0x8800",
+      "png_size": 257,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 11,
+      "mpd_index": 0,
+      "offset": 2395,
+      "frame_flags": "0x8800",
+      "png_size": 239,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 12,
+      "mpd_index": 0,
+      "offset": 2614,
+      "frame_flags": "0x8800",
+      "png_size": 257,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 13,
+      "mpd_index": 0,
+      "offset": 2851,
+      "frame_flags": "0x8800",
+      "png_size": 269,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 14,
+      "mpd_index": 0,
+      "offset": 3100,
+      "frame_flags": "0x8800",
+      "png_size": 263,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 15,
+      "mpd_index": 0,
+      "offset": 3343,
+      "frame_flags": "0x8800",
+      "png_size": 260,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 16,
+      "mpd_index": 0,
+      "offset": 3583,
+      "frame_flags": "0x8800",
+      "png_size": 257,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 17,
+      "mpd_index": 0,
+      "offset": 3820,
+      "frame_flags": "0x8800",
+      "png_size": 257,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 18,
+      "mpd_index": 0,
+      "offset": 4057,
+      "frame_flags": "0x8800",
+      "png_size": 251,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 19,
+      "mpd_index": 0,
+      "offset": 4288,
+      "frame_flags": "0x8800",
+      "png_size": 254,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 20,
+      "mpd_index": 0,
+      "offset": 4522,
+      "frame_flags": "0x8800",
+      "png_size": 254,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 21,
+      "mpd_index": 0,
+      "offset": 4756,
+      "frame_flags": "0x8800",
+      "png_size": 254,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 22,
+      "mpd_index": 0,
+      "offset": 4990,
+      "frame_flags": "0x8800",
+      "png_size": 257,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 23,
+      "mpd_index": 0,
+      "offset": 5227,
+      "frame_flags": "0x8800",
+      "png_size": 169,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 24,
+      "mpd_index": 0,
+      "offset": 5376,
+      "frame_flags": "0x8800",
+      "png_size": 254,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 25,
+      "mpd_index": 0,
+      "offset": 5610,
+      "frame_flags": "0x8800",
+      "png_size": 260,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 26,
+      "mpd_index": 0,
+      "offset": 5850,
+      "frame_flags": "0x8800",
+      "png_size": 254,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 27,
+      "mpd_index": 0,
+      "offset": 6084,
+      "frame_flags": "0x8800",
+      "png_size": 257,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 28,
+      "mpd_index": 0,
+      "offset": 6321,
+      "frame_flags": "0x8800",
+      "png_size": 269,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 29,
+      "mpd_index": 0,
+      "offset": 6570,
+      "frame_flags": "0x8800",
+      "png_size": 254,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 30,
+      "mpd_index": 0,
+      "offset": 6804,
+      "frame_flags": "0x8800",
+      "png_size": 257,
+      "width": 16,
+      "height": 16,
+      "crc_ok": true
+    }
+  ],
+  "errors": []
+}

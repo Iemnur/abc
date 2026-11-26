@@ -1,0 +1,120 @@
+{
+  "source_mph": "D:\\Tmp\\AI\\re15\\Heroes_Lore_Wind_Of_Soltia_decompile\\enm\\17.mph",
+  "flags": "0x04000000",
+  "has_palette_complex_mode": false,
+  "has_flip": true,
+  "frame_count": 11,
+  "frames": [
+    {
+      "frame": 0,
+      "mpd_index": 0,
+      "offset": 0,
+      "frame_flags": "0x9800",
+      "png_size": 179,
+      "width": 4,
+      "height": 21,
+      "crc_ok": true
+    },
+    {
+      "frame": 1,
+      "mpd_index": 0,
+      "offset": 159,
+      "frame_flags": "0x9800",
+      "png_size": 152,
+      "width": 18,
+      "height": 4,
+      "crc_ok": true
+    },
+    {
+      "frame": 2,
+      "mpd_index": 0,
+      "offset": 291,
+      "frame_flags": "0x9800",
+      "png_size": 588,
+      "width": 15,
+      "height": 23,
+      "crc_ok": true
+    },
+    {
+      "frame": 3,
+      "mpd_index": 0,
+      "offset": 859,
+      "frame_flags": "0x9800",
+      "png_size": 197,
+      "width": 8,
+      "height": 9,
+      "crc_ok": true
+    },
+    {
+      "frame": 4,
+      "mpd_index": 0,
+      "offset": 1036,
+      "frame_flags": "0x9800",
+      "png_size": 516,
+      "width": 15,
+      "height": 21,
+      "crc_ok": true
+    },
+    {
+      "frame": 5,
+      "mpd_index": 0,
+      "offset": 1532,
+      "frame_flags": "0x9800",
+      "png_size": 194,
+      "width": 8,
+      "height": 10,
+      "crc_ok": true
+    },
+    {
+      "frame": 6,
+      "mpd_index": 0,
+      "offset": 1706,
+      "frame_flags": "0x9800",
+      "png_size": 636,
+      "width": 15,
+      "height": 26,
+      "crc_ok": true
+    },
+    {
+      "frame": 7,
+      "mpd_index": 0,
+      "offset": 2322,
+      "frame_flags": "0x9800",
+      "png_size": 568,
+      "width": 13,
+      "height": 26,
+      "crc_ok": true
+    },
+    {
+      "frame": 8,
+      "mpd_index": 0,
+      "offset": 2870,
+      "frame_flags": "0x9800",
+      "png_size": 599,
+      "width": 16,
+      "height": 23,
+      "crc_ok": true
+    },
+    {
+      "frame": 9,
+      "mpd_index": 0,
+      "offset": 3449,
+      "frame_flags": "0x9800",
+      "png_size": 190,
+      "width": 10,
+      "height": 7,
+      "crc_ok": true
+    },
+    {
+      "frame": 10,
+      "mpd_index": 0,
+      "offset": 3619,
+      "frame_flags": "0x9800",
+      "png_size": 654,
+      "width": 16,
+      "height": 26,
+      "crc_ok": true
+    }
+  ],
+  "errors": []
+}

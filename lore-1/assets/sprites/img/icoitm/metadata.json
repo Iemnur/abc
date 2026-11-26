@@ -1,0 +1,240 @@
+{
+  "source_mph": "D:\\Tmp\\AI\\re15\\Heroes_Lore_Wind_Of_Soltia_decompile\\img\\icoitm.mph",
+  "flags": "0x04000000",
+  "has_palette_complex_mode": false,
+  "has_flip": true,
+  "frame_count": 23,
+  "frames": [
+    {
+      "frame": 0,
+      "mpd_index": 0,
+      "offset": 0,
+      "frame_flags": "0x9800",
+      "png_size": 271,
+      "width": 15,
+      "height": 15,
+      "crc_ok": true
+    },
+    {
+      "frame": 1,
+      "mpd_index": 0,
+      "offset": 251,
+      "frame_flags": "0x9800",
+      "png_size": 248,
+      "width": 13,
+      "height": 13,
+      "crc_ok": true
+    },
+    {
+      "frame": 2,
+      "mpd_index": 0,
+      "offset": 479,
+      "frame_flags": "0x9800",
+      "png_size": 275,
+      "width": 15,
+      "height": 15,
+      "crc_ok": true
+    },
+    {
+      "frame": 3,
+      "mpd_index": 0,
+      "offset": 734,
+      "frame_flags": "0x9800",
+      "png_size": 488,
+      "width": 15,
+      "height": 20,
+      "crc_ok": true
+    },
+    {
+      "frame": 4,
+      "mpd_index": 0,
+      "offset": 1202,
+      "frame_flags": "0x9800",
+      "png_size": 284,
+      "width": 15,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 5,
+      "mpd_index": 0,
+      "offset": 1466,
+      "frame_flags": "0x9800",
+      "png_size": 263,
+      "width": 15,
+      "height": 15,
+      "crc_ok": true
+    },
+    {
+      "frame": 6,
+      "mpd_index": 0,
+      "offset": 1709,
+      "frame_flags": "0x9800",
+      "png_size": 286,
+      "width": 15,
+      "height": 18,
+      "crc_ok": true
+    },
+    {
+      "frame": 7,
+      "mpd_index": 0,
+      "offset": 1975,
+      "frame_flags": "0x9800",
+      "png_size": 372,
+      "width": 11,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 8,
+      "mpd_index": 0,
+      "offset": 2327,
+      "frame_flags": "0x9800",
+      "png_size": 273,
+      "width": 11,
+      "height": 19,
+      "crc_ok": true
+    },
+    {
+      "frame": 9,
+      "mpd_index": 0,
+      "offset": 2580,
+      "frame_flags": "0x9800",
+      "png_size": 400,
+      "width": 11,
+      "height": 19,
+      "crc_ok": true
+    },
+    {
+      "frame": 10,
+      "mpd_index": 0,
+      "offset": 2960,
+      "frame_flags": "0x9800",
+      "png_size": 364,
+      "width": 11,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 11,
+      "mpd_index": 0,
+      "offset": 3304,
+      "frame_flags": "0x9800",
+      "png_size": 212,
+      "width": 13,
+      "height": 12,
+      "crc_ok": true
+    },
+    {
+      "frame": 12,
+      "mpd_index": 0,
+      "offset": 3496,
+      "frame_flags": "0x9800",
+      "png_size": 232,
+      "width": 9,
+      "height": 16,
+      "crc_ok": true
+    },
+    {
+      "frame": 13,
+      "mpd_index": 0,
+      "offset": 3708,
+      "frame_flags": "0x9800",
+      "png_size": 316,
+      "width": 14,
+      "height": 21,
+      "crc_ok": true
+    },
+    {
+      "frame": 14,
+      "mpd_index": 0,
+      "offset": 4004,
+      "frame_flags": "0x9800",
+      "png_size": 203,
+      "width": 11,
+      "height": 13,
+      "crc_ok": true
+    },
+    {
+      "frame": 15,
+      "mpd_index": 0,
+      "offset": 4187,
+      "frame_flags": "0x9800",
+      "png_size": 168,
+      "width": 12,
+      "height": 8,
+      "crc_ok": true
+    },
+    {
+      "frame": 16,
+      "mpd_index": 0,
+      "offset": 4335,
+      "frame_flags": "0x9800",
+      "png_size": 225,
+      "width": 11,
+      "height": 15,
+      "crc_ok": true
+    },
+    {
+      "frame": 17,
+      "mpd_index": 0,
+      "offset": 4540,
+      "frame_flags": "0x9800",
+      "png_size": 192,
+      "width": 10,
+      "height": 10,
+      "crc_ok": true
+    },
+    {
+      "frame": 18,
+      "mpd_index": 0,
+      "offset": 4712,
+      "frame_flags": "0x9800",
+      "png_size": 236,
+      "width": 14,
+      "height": 12,
+      "crc_ok": true
+    },
+    {
+      "frame": 19,
+      "mpd_index": 0,
+      "offset": 4928,
+      "frame_flags": "0x9800",
+      "png_size": 289,
+      "width": 15,
+      "height": 17,
+      "crc_ok": true
+    },
+    {
+      "frame": 20,
+      "mpd_index": 0,
+      "offset": 5197,
+      "frame_flags": "0x9800",
+      "png_size": 252,
+      "width": 14,
+      "height": 17,
+      "crc_ok": true
+    },
+    {
+      "frame": 21,
+      "mpd_index": 0,
+      "offset": 5429,
+      "frame_flags": "0x9800",
+      "png_size": 257,
+      "width": 12,
+      "height": 15,
+      "crc_ok": true
+    },
+    {
+      "frame": 22,
+      "mpd_index": 0,
+      "offset": 5666,
+      "frame_flags": "0x9800",
+      "png_size": 221,
+      "width": 11,
+      "height": 15,
+      "crc_ok": true
+    }
+  ],
+  "errors": []
+}
